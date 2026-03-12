@@ -1,0 +1,27 @@
+body {
+  background: url(./horizontal-view-of-asphalt-road-elevated-bridge-route-to-cut-through-the-main-road-background-of-trees-and-green-grass-vector.jpg);
+  background-size: cover;
+  
+}
+
+img {
+    animation-name: abcd;
+    animation-duration: 6s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    position: relative;
+    top: 280px;
+    left: 0px;
+    height: 300px;
+
+}
+
+
+@keyframes abcd {
+ 0% { top: 280px; left: 0px;}
+ 25% { top: 280px; left: 100px;}
+ 50% { top: 280px; left: 300px;}
+ 75% { top: 280px; left: 500px;
+}
+100% { top: 280; left: 1367px;}
+}
